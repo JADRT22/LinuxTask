@@ -58,7 +58,7 @@ jobs:
           fi
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           body_path: release_notes.md
           draft: false
@@ -100,7 +100,7 @@ jobs:
           ls -l build/appimage/dist/LinuxTask-x86_64.AppImage
 
       - name: Attach the AppImage to the release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ github.ref_name }}
           files: build/appimage/dist/LinuxTask-x86_64.AppImage
